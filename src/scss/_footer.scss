@@ -1,0 +1,99 @@
+footer {
+  align-self: flex-end;
+  padding: 30px;
+  background-color: #202427;
+}
+.footer {
+  &-nav {
+    &-link {
+      font-family: "Montserrat", sans-serif;
+      color: $main-white !important;
+      transition: color 0.3s;
+
+      &:hover {
+        color: $secondary-orange !important;
+      }
+
+      &:active {
+        color: $main-white !important;
+      } 
+    } 
+  }
+
+
+  &-logo {
+    line-height: 100%;
+    align-self: center;
+
+    @media (min-width: $desktop) {
+      align-self: flex-start;
+    }
+  }
+
+  &-logo-img {
+    height: 100%;
+    width: 175px;
+
+    @media (min-width: $mobile) {
+      width: 200px;
+    }
+  }
+
+  &-partners-logos-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+
+  &-partner-logo-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    height: 75px;
+
+    @media (min-width: $tablet) {
+      width: 150px; 
+      height: 100px; 
+    }
+  }
+
+  &-partner-logo-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+  }
+
+  &-partner-logo-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: grayscale(100%); 
+    transition: filter 0.3s, transform 0.3s; 
+
+    &:hover {
+      filter: grayscale(0%); 
+      transform: scale(1.03);
+    }
+  }
+  
+  &-disclaimer-text-wrapper  {
+    color: $main-white;
+    
+    
+    h1, h2, h3, h4 {
+      font-family: "Montserrat", sans-serif;
+      margin-bottom: 0;
+      line-height: 120%;
+    }
+
+    p {
+      font-family: "Montserrat", sans-serif;
+      margin-bottom: 5px;
+    }
+  }
+}
+

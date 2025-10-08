@@ -1,0 +1,13 @@
+.about-page {
+  flex: 1;
+  &-block {
+    @include block-AllMedia-Paddings;
+    &-title {
+      @include typography-h1;
+    }
+
+    &-content {
+      @include apply-content-heading_and_text-styles-h2-h3-h4;
+    }
+  }
+}

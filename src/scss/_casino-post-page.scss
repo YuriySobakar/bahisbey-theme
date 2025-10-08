@@ -1,0 +1,316 @@
+#breadcrumbs {
+  @include typography-text;
+  @include block-AllMedia-Paddings;
+}
+
+.casino-post {
+
+  &-grid {
+    position: relative;
+  }
+  &-hero {
+    &-header {
+      @include block-AllMedia-Paddings;
+
+      &-logo{
+        width: 65px;
+        height: auto;
+
+        @media (min-width: $tablet) {
+          width: 80px;
+        }
+
+        @media (min-width: $desktop) {
+          width: 120px;
+        }
+      }
+
+      &-title {
+        @include typography-h1;
+        color: $main-white;
+        margin-left: 1.5rem;
+
+        @media (min-width: $tablet) {
+          margin-left: 2.5rem;
+        }
+      }
+    }
+
+    &-info {
+      &-block {
+        @include block-AllMedia-Paddings;
+        &-title {
+          @include typography-h3;
+          color: $main-white;
+          margin-bottom: 0;
+          padding-bottom: 0;
+        }
+
+        &-content {
+          @include apply-content-heading_and_text-styles-h2-h3-h4;
+          color: $main-white;
+          font-weight: 600;
+          line-height: 24px;
+          margin-top: auto;
+        }
+      }
+    }
+
+    &-banner {
+      width: 95%;
+      height: auto; 
+      align-self: center;
+
+      &-wrapper {
+        background-color: $main-dark-blue;
+        border: 1px solid $borders-light-grey;
+        box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, 
+                  rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, 
+                  rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, 
+                  rgba(0, 0, 0, 0.06) 0px 2px 1px, 
+                  rgba(0, 0, 0, 0.09) 0px 4px 2px, 
+                  rgba(0, 0, 0, 0.09) 0px 8px 4px, 
+                  rgba(0, 0, 0, 0.09) 0px 16px 8px, 
+                  rgba(0, 0, 0, 0.09) 0px 32px 16px;
+        transition: border 0.3s ease-in-out;
+
+        @media(min-width: calc($desktop-hd + 135px)) {
+          position: fixed;
+          top: 14%;
+          right: 5%;
+          height: auto;
+          width: 40rem;
+          padding: 2rem;
+          border-radius: 2rem;
+          
+        }
+
+        &:hover {
+          border: 1px solid $coral;
+        }
+      }
+
+      
+      &-title {
+        @include typography-h3;
+        color: $coral;
+        font-weight: 800;
+      }
+
+      &-text {
+        @include apply-content-heading_and_text-styles-h2-h3-h4;
+        color: $main-white;
+        margin-bottom: 2rem;
+
+        @media (min-width: calc($desktop-hd + 135px)) {
+          font-size: 30px;
+        }
+      }
+
+      &-button {
+        width: 75%;
+        align-self: center;
+        background-color: $secondary-orange;
+        border: none;
+        transition: background-color 0.3s ease-in-out;
+        @include typography-text;
+        font-weight: 500;
+
+        &:hover {
+          background-color: $coral;
+        }
+      }
+    }
+  }
+
+  &-banner-block {
+    @include block-AllMedia-Paddings;
+
+    &-image {
+      @include bannerImage;
+    }
+  }
+
+  &-opinions-and-reviews {
+    @include block-AllMedia-Paddings;
+
+    &-title {
+      @include typography-h2;
+    }
+
+    &-content {
+      @include apply-content-heading_and_text-styles-h2-h3-h4;
+    }
+  }
+
+  &-pros-and-cons {
+    &-title {
+      @include typography-h2;
+      color: $main-white;
+    }
+
+    &-content {
+      @include apply-content-heading_and_text-styles-h2-h3-h4;
+    }
+
+    &-container {
+      display: flex;
+      flex-direction: column;
+
+      @media (min-width: $tablet) {
+        justify-content: space-around;
+        flex-direction: row;
+      }
+    }
+    
+    &-list {
+      &-title {
+        @include typography-h3;
+      }
+
+      &-item-icon-ben {
+        color: $secondary-light-green;
+      }
+
+      &-item-icon-dis {
+        color: $secondary-red;
+      }
+
+      &-item {
+        @include apply-content-heading_and_text-styles-h2-h3-h4;
+        color: $main-white;
+        margin-left: 1rem;
+
+        &-text {
+          margin-left: 0.5rem;
+        }
+      }
+    }
+
+  }
+
+  &-offers {
+    @include block-AllMedia-Paddings;
+
+    &-title {
+      @include typography-h2;
+    }
+
+    &-content {
+      @include apply-content-heading_and_text-styles-h2-h3-h4;
+    }
+
+    &-banner-wrapper {
+      @include block-AllMedia-Paddings;
+    }
+
+    &-banner-img {
+      @include bannerImage;
+    }
+  }
+
+  &-bonuses {
+    @include block-AllMedia-Paddings;
+    
+    &-title {
+      @include typography-h2;
+    }
+
+    &-short-description {
+      @include apply-content-heading_and_text-styles-h2-h3-h4;
+    }
+
+    &-item-title {
+      @include typography-h3;
+      color: $main-white;
+    }
+
+    &-item-content {
+      @include apply-content-heading_and_text-styles-h2-h3-h4;
+    }
+
+    &-item-banner {
+      @include block-AllMedia-Paddings;
+    }
+
+    &-item-banner-img {
+      @include bannerImage;
+    }
+  }
+
+  &-games {
+    @include block-AllMedia-Paddings;
+
+    &-block-title {
+      @include typography-h2;
+    }
+
+    &-block-description-article {
+      @include apply-content-heading_and_text-styles-h2-h3-h4;
+    }
+
+    &-list {
+      &-game-item {
+        &-title {
+          @include typography-h3;
+        }
+
+        &-description-article {
+          @include apply-content-heading_and_text-styles-h2-h3-h4;
+        }
+
+        &-banner-wrapper {
+          @include block-AllMedia-Paddings;
+
+          &-img {
+            @include bannerImage;
+          }
+        }
+      }
+    }
+  }
+
+  &-mobile-app {
+    @include block-AllMedia-Paddings;
+
+    &-title {
+      @include typography-h2;
+    }
+
+    &-content {
+      @include apply-content-heading_and_text-styles-h2-h3-h4;
+    }
+  }
+
+  &-deposits-and-withdrawals {
+    @include block-AllMedia-Paddings;
+
+    &-block-title {
+      @include typography-h2;
+    }
+
+    &-content {
+      @include apply-content-heading_and_text-styles-h2-h3-h4;
+    }
+
+    &-banner-wrapper {
+      @include block-AllMedia-Paddings;
+
+      &-img {
+        @include bannerImage;
+      }
+    }
+
+    &-list {
+      &-item {
+        &-title {
+          @include typography-h3;
+        }
+
+        &-content {
+          @include apply-content-heading_and_text-styles-h2-h3-h4;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+.cookies-policy {
+  flex: 1;
+
+  &-page-title {
+    @include typography-h1;
+  }
+
+  &-block {
+    &-list {
+      &-item {
+        @include block-AllMedia-Paddings;
+        &-title {
+          @include typography-h2;
+        }
+
+        &-content {
+         @include apply-content-heading_and_text-styles-h2-h3-h4;
+        }
+      }
+    }
+  }
+}

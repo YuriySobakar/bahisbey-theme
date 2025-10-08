@@ -1,0 +1,70 @@
+$default-rem-size: 10px;
+
+// colors for Bahisbey branding
+  // main colors
+  $main-dark-green: #23896f;
+  $main-dark-blue: #011934;
+  $main-white: #fff;
+  // secondary colors
+  $secondary-orange: #d48c50;
+  $secondary-light-green: #3ce792;
+  $secondary-red: #ce000b;
+  // background colors
+  $background-black: #000;
+  $background-dark-green: $main-dark-green;
+  $background-dark-blue: $main-dark-blue;
+
+// Colors for inverted theme styling
+
+  $bg-light-grey: #F5F5F5;
+  $bg-dark-grey: #202427;
+  $orange: #FF6F3F;
+  $coral: #FF7F50;
+  $coral-light: #fae8df;
+  $text-dark: #333333;
+  $text-light: #F5F5F5;
+  $borders-light-grey: #D3D3D3;
+  $blue: #3F88FF;
+  $turquoise: #40E0D0; 
+
+// Основная цветовая схема:
+// Фон: Светло-серый или почти белый (#F5F5F5).
+// Текст: Чёрный или тёмно-серый (#333333) для высокого контраста.
+// Акценты (обратный к зелёному): Оранжевый (#FF6F3F) или мягкий коралловый (#FF7F50).
+// Кнопки: Белый фон с оранжевой границей и текстом, или заполненные оранжевые кнопки с белым текстом.
+// Линии/бордеры: Светло-серый (#D3D3D3).
+// Альтернативные акценты:
+// Если оранжевый слишком яркий, можно использовать:
+
+// Синий (#3F88FF) или бирюзовый (#40E0D0).
+
+//screen width
+  $mobile: 576px;
+  $tablet: 768px;
+  $desktop: 992px;
+  $desktop-hd: 1200px;
+
+// title font-sizes
+  //  h1
+  $h1-mobile: 2.4rem;
+  $h1-tablet: 2.88rem;
+  $h1-desktop: 3.5rem;
+  $h1-desktop-hd: 3.5rem;
+
+  //  h2
+  $h2-mobile: 2.2rem;
+  $h2-tablet: 2.4rem;
+  $h2-desktop: 2.64rem;
+  $h2-desktop-hd: 3.12rem;
+
+  //  h3
+  $h3-mobile: 2rem;
+  $h3-tablet: 2.2rem;
+  $h3-desktop: 2.4rem;
+  $h3-desktop-hd: 2.6rem;
+
+  // h4
+  $h4-mobile: 1.8rem;
+  $h4-tablet: 2rem;
+  $h4-desktop: 2rem;
+  $h4-desktop-hd: 2.2rem;

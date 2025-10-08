@@ -1,0 +1,36 @@
+.review-page {
+  &-hero-block {
+
+    &-title {
+      @include typography-h1;
+    }
+
+    &-banner {
+      @include block-AllMedia-Paddings;
+
+      &-img {
+        @include bannerImage;
+      }
+    }
+  }
+
+  &-topic-block {
+    @include block-AllMedia-Paddings;
+
+    &-title {
+      @include typography-h2;
+    }
+
+    &-content {
+      @include apply-content-heading_and_text-styles-h2-h3-h4;
+    }
+
+    &-banner {
+      @include block-AllMedia-Paddings;
+
+      &-img {
+        @include bannerImage;
+      }
+    }
+  }
+}

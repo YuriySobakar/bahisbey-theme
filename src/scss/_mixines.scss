@@ -1,0 +1,172 @@
+// h1
+@mixin typography-h1 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  padding-bottom: 10px;
+  // text-transform: uppercase;
+  font-size: $h1-mobile;
+  color: $text-dark;
+
+  @media (min-width: $tablet) {
+    font-size: $h1-tablet;
+    padding-bottom: 15px;
+  }
+
+  @media (min-width: $desktop) {
+    font-size: $h1-desktop;
+    padding-bottom: 20px;
+  }
+
+  @media (min-width: $desktop-hd) {
+    font-size: $h1-desktop-hd;
+  }
+}
+
+// h2
+@mixin typography-h2 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  padding-bottom: 8px;
+  // text-transform: uppercase;
+  font-size: $h2-mobile;
+  color: $text-dark;
+
+  @media (min-width: $tablet) {
+    font-size: $h2-tablet;
+    padding-bottom: 10px;
+  }
+
+  @media (min-width: $desktop) {
+    font-size: $h2-desktop;
+    padding-bottom: 15px;
+  }
+
+  @media (min-width: $desktop-hd) {
+    font-size: $h2-desktop-hd;
+  }
+}
+
+// h3
+@mixin typography-h3 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  color: $text-dark;
+  // text-transform: uppercase;
+  font-size: $h3-mobile;
+
+  @media (min-width: $tablet) {
+    font-size: $h3-tablet;
+
+  }
+
+  @media (min-width: $desktop) {
+    font-size: $h3-desktop;
+
+  }
+
+  @media (min-width: $desktop-hd) {
+    font-size: $h3-desktop-hd;
+  }
+}
+
+// h4
+@mixin typography-h4 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  color: $main-white;
+  // text-transform: uppercase;
+  font-size: $h4-mobile;
+
+  @media (min-width: $tablet) {
+    font-size: $h4-tablet;
+  }
+
+  @media (min-width: $desktop) {
+    font-size: $h4-desktop;
+  }
+
+  @media (min-width: $desktop-hd) {
+    font-size: $h4-desktop-hd;
+  }
+}
+
+// text mixin
+@mixin typography-text {
+  font-family: "Montserrat", sans-serif;;
+  color: $text-dark;
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 1.4;
+  letter-spacing: 0.05rem;
+  overflow: auto;
+  margin-bottom: 5px;
+  
+  @media (min-width: $tablet) {
+    font-size: 1.6rem;
+    margin-bottom: 8px;
+  }
+
+  @media (min-width: $desktop) {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+  }
+
+  @media (min-width: $desktop-hd) {
+    font-size: 1.8rem;
+  }
+}
+
+// blocks all media paddings
+@mixin block-AllMedia-Paddings {
+  padding: 15px 0 10px 0;
+
+  @media (min-width: $tablet) {
+    padding: 20px 0 15px 0;
+  }
+
+  @media (min-width: $desktop) {
+    padding: 25px 0 15px 0;
+  }
+}
+
+@mixin apply-content-heading_and_text-styles-h2-h3-h4 {
+  h2 {
+    @include typography-h2;
+    @include block-AllMedia-Paddings();
+  }
+
+  h3 {
+    @include typography-h3;
+  }
+
+  h4 {
+   @include typography-h4;
+  }
+
+  p {
+    @include typography-text;
+  }
+
+  @include typography-text;
+
+}
+
+
+
+// all media banner image
+@mixin bannerImage {
+  width: 360px;
+  height: auto;
+
+  @media (min-width: $tablet) {
+    width: 700px;
+  }
+
+  @media (min-width: $desktop) {
+    width: 1024px;
+  }
+
+  @media (min-width: $desktop-hd) {
+    width: 1200px;
+  }
+}
